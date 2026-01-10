@@ -1,2 +1,2 @@
 FROM fyb3roptik/threadfin:latest
-EXPOSE 34400
+EXPOSE 10000
