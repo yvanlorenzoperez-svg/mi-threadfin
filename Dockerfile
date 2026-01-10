@@ -1,3 +1,5 @@
+FROM fyb3roptik/threadfin:latest
+
 FROM alpine:latest
 
 WORKDIR /app
