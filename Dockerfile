@@ -1,3 +1,2 @@
-FROM threadfin/threadfin:latest
-
+FROM fyb3roptik/threadfin:latest
 EXPOSE 34400
